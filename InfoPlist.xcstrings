@@ -1,6 +1,19 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
+    "CFBundleGetInfoString" : {
+      "comment" : "Get Info string",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "1.4.1"
+          }
+        }
+      },
+      "shouldTranslate" : false
+    },
     "CFBundleName" : {
       "comment" : "This is the name that shows up in the menu",
       "extractionState" : "manual",

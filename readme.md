@@ -1,4 +1,4 @@
-**Note:** this read-me was originally made back when Mac OS X 10.1 was released. A lot of things have changed with macOS and development environment have changed. Some changes to the read-me have been made, but some sections have not been poked. For instance, not a lot of people use CVS nowadays, and ProjectBuilder has been replaced by Xcode.
+**Note:** this read-me was originally made back when Mac OS X 10.1 was released. A lot of things have changed with macOS and development environments have changed. Some changes to the read-me have been made, but some sections have not been poked. For instance, not a lot of people use CVS nowadays, and ProjectBuilder has been replaced by Xcode.
 
 # RCEnvironment
 
@@ -60,7 +60,7 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS “AS IS” AND ANY EXPRESS O
 # History
 
 1.3	Compiled as universal binary for usage on Intel Macs.
-	Fixed memory leak.
+Fixed memory leak.
 
 1.2.2	Fixed issue with using functionality that was only available in Panther.
 

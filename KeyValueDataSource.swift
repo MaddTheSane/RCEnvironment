@@ -34,7 +34,7 @@ private let KEY_COLUMN_ID = NSUserInterfaceItemIdentifier(rawValue: "key")
 
 
 class KeyValueDataSource : NSObject, NSTableViewDataSource, NSControlTextEditingDelegate {
-	public static let changedNotification = NSNotification.Name(rawValue: "RCKeyValueDataSourceChangedNotification")
+	public static let changedNotification = Notification.Name(rawValue: "RCKeyValueDataSourceChangedNotification")
 	
 	var bundleIdentifier: String!
 	
@@ -100,7 +100,7 @@ class KeyValueDataSource : NSObject, NSTableViewDataSource, NSControlTextEditing
 	}
 	
 	private func keyExistsAlready(_ aKey: String) -> Bool {
-		return index(ofKey: aKey) != nil
+		return values.contains(where: { $0.key == aKey })
 	}
 	
 	@IBAction func addItem(_ sender: Any!) {

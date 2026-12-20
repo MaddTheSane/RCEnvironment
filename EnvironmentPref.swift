@@ -69,7 +69,7 @@ public class EnvironmentPref : NSPreferencePane {
 		versionField.stringValue = infoDictionary["CFBundleVersion"] as? String ?? "unknown"
 		
 		if let aboutTextFile = bundle.url(forResource: "AboutText", withExtension: "rtf") {
-			var aboutTextScrollView = aboutField.enclosingScrollView!
+			let aboutTextScrollView = aboutField.enclosingScrollView!
 			aboutField.readRTFD(fromFile: aboutTextFile.path)
 			aboutField.drawsBackground = false
 			aboutField.textContainerInset = .zero
